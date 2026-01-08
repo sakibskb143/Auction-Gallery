@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "Vintage Camera",
+    "description": "A classic vintage camera in excellent working condition, perfect for collectors.",
+    "currentBidPrice": 120,
+    "timeLeft": "2h 30m",
+    "bidsCount": 8,
+    "image": "https://ibb.co.com/mrCm35H2"
+  },
+  {
+    "id": 2,
+    "title": "Luxury Wrist Watch",
+    "description": "Premium luxury wrist watch with leather strap and elegant design.",
+    "currentBidPrice": 350,
+    "timeLeft": "5h 15m",
+    "bidsCount": 14,
+    "image": "https://ibb.co.com/0yfLSGb8"
+  },
+  {
+    "id": 3,
+    "title": "Antique Wooden Chair",
+    "description": "Handcrafted antique wooden chair with a timeless and durable build.",
+    "currentBidPrice": 220,
+    "timeLeft": "1d 3h",
+    "bidsCount": 6,
+    "image": "https://ibb.co.com/SDfDfkp4"
+  },
+  {
+    "id": 4,
+    "title": "Gaming Headphones",
+    "description": "High-quality gaming headphones with surround sound and noise cancellation.",
+    "currentBidPrice": 90,
+    "timeLeft": "4h 50m",
+    "bidsCount": 11,
+    "image": "https://ibb.co.com/6J8CQjwp"
+  },
+  {
+    "id": 5,
+    "title": "Smartphone Pro Max",
+    "description": "Latest smartphone with powerful performance, advanced camera, and long battery life.",
+    "currentBidPrice": 780,
+    "timeLeft": "8h 40m",
+    "bidsCount": 21,
+    "image": "https://ibb.co.com/PG80SCNL"
+  },
+  {
+    "id": 6,
+    "title": "Modern Desk Lamp",
+    "description": "Minimalist modern desk lamp with adjustable brightness and sleek design.",
+    "currentBidPrice": 45,
+    "timeLeft": "12h 10m",
+    "bidsCount": 4,
+    "image": "https://ibb.co.com/zhFcM3nw"
+  }
+]
